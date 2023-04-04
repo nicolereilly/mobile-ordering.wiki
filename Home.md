@@ -1,4 +1,5 @@
-![](Process.png)
+![(Process.png)]
+
 Welcome to the mobile-ordering wiki!
 Trowbridges Mobile Order App
 Team Name: Frosty Coders
