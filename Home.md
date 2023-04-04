@@ -4,10 +4,11 @@ Team Name: Frosty Coders
 GitHub Link: https://github.com/nicolereilly/mobile-ordering
 Render Link: https://mobile-ordering.onrender.com/
 
-Story Card 
+Story Card
 As a - Hungry customer
 I want - A place an order online from Trowbridge
 So that - I don’t have to wait in line at the store
+![Image](https://user-images.githubusercontent.com/111913185/229928868-f2da6d6a-1460-4af9-a62e-30137cbe0401.png)
 
 App Functions:
 Create a mobile order
@@ -16,6 +17,8 @@ Delete something from your order
 Send order summary to an email (the restaurant/ customer)
 Build your own (based on available ingredients)
 Will have calculating functions
+
+![Image](https://user-images.githubusercontent.com/111913185/229928944-c37c98b7-feac-4bd8-92ab-ba93620583c1.png)
 
 Resources:
 [Online Restaurant Ordering System In Java With Source Code - Codezips](https://codezips.com/java/online-restaurant-ordering-system-in-java-with-source-code/)
