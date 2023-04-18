@@ -42,11 +42,4 @@ Enter customer info to place an order
 Submit or cancel
 Send confirmation to the customer
 
-COMMENTS / CONVO
-3/14/23
-What do we want to do/complete today?
-LS - I will try and figure out what else he wants out of my DB 
-NR - I created a render and linked it up at the top
-KG -I made the milestones 
-ML - Start README - Add stuff from page one and begin formatting with text/emojis - don't include resources, leave those here (Story Card, App Functions, Need to Do / Issues)
 
