@@ -54,3 +54,5 @@ Sprint 1 NEED TO DO:
 A before flow chart or picture of how one orders now then an example of how the app could be - To show the problem of long lines etc
 Put to do/issues into github and projects
 Use wiki page for notes like this doc
+
+MONGO_URI = mongodb+srv://lschmidt:y0bLuTb1EZCYw9fg@cluster0.8khag9y.mongodb.net/?retryWrites=true&w=majority
