@@ -1,4 +1,4 @@
-# SPRINT 2 REVIEW NOTES (4/18):
+SPRINT 2 REVIEW NOTES (4/18):
 
 these have all been added to the project board as issues yippee
 
