@@ -22,9 +22,7 @@
 ![7 1](https://user-images.githubusercontent.com/111534190/235482025-b63f7d5b-f8f3-46ad-a691-6612d0736a02.png)
 ![7 2](https://user-images.githubusercontent.com/111534190/235482027-4035025d-d894-45b7-a2b7-3c7b204d04d6.png)
 ![7 3](https://user-images.githubusercontent.com/111534190/235482029-75cba1d3-13b5-4a79-9cac-833f4cc9362e.png)
-<br>
-## April 26
-![8 1](https://user-images.githubusercontent.com/111534190/235482030-1fda9b6a-5594-455a-aad9-6079154eea49.png)
-![8 2](https://user-images.githubusercontent.com/111534190/235482035-3b071b0b-8ec5-4e27-84bb-e224abad2b81.png)
+<br> Here you see a changed menu and order page. <br> We created a picture menu that is sectioned easier for the user to read and understand. On the menu page, we created number inputs with every menu item. <br> The order page was very long so we still were not very happy with it. 
+## May 2
 ![8 3](https://user-images.githubusercontent.com/111534190/235482037-e0362500-887b-4f17-a991-bebd9e1c2702.png)
-<br>
+<br> Now we are where we ended off. We simplified the app to only be able to order what Trowbridge's specializes in - scoops of ice cream. We simplified the menu and ordering process so the user simply has to press the button of the item they want and it will go to their cart for a seamless transaction. 
