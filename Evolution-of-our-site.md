@@ -25,4 +25,4 @@
 <br> Here you see a changed menu and order page. <br> We created a picture menu that is sectioned easier for the user to read and understand. On the menu page, we created number inputs with every menu item. <br> The order page was very long so we still were not very happy with it. 
 ## May 2
 ![8 3](https://user-images.githubusercontent.com/111534190/235482037-e0362500-887b-4f17-a991-bebd9e1c2702.png)
-<br> Now we are where we ended off. We simplified the app to only be able to order what Trowbridge's specializes in - scoops of ice cream. We simplified the menu and ordering process so the user simply has to press the button of the item they want and it will go to their cart for a seamless transaction. 
+<br> Now we are pretty close to where we ended off. We simplified the app to only be able to order what Trowbridge's specializes in - scoops of ice cream. We simplified the menu and ordering process so the user simply has to press the button of the item they want and it will go to their cart for a seamless transaction. 
